@@ -2,8 +2,8 @@
 
 
 ---
-## [Tiny Teapot](https://teapotai.com/blogs/tiny_teapot)
-Feb 12 2206
+## [Announcing Tiny Teapot](https://teapotai.com/blogs/tiny_teapot)
+Feb 12 2026
 
 ---
 ## [Running TeapotLLM in the Browser](https://teapotai.com/blogs/teapotllm_onnx_release)
